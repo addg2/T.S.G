@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T.S.G - الشركة المصرية للتجارة والصناعة | مستوردين ومصنعين الستانلس ستيل</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+        }
+        
+        .steel-gradient {
+            background: linear-gradient(135deg, #64748b 0%, #94a3b8 50%, #cbd5e1 100%);
+        }
+        
+     .logo-container {
+    
+    background: transparent;
+    box-shadow: none;
+    display: inline-block;
+    max-width: 400px;
+}
+
+body {
+    background-color: blue;
+}
+        
+        
+        .logo-image {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        
+        .section-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 2px solid #cbd5e1;
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .product-item {
+            background: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            transition: all 0.2s ease;
+        }
+        
+        .product-item:hover {
+            background: #e2e8f0;
+            border-color: #3b82f6;
+        }
+        
+        .icon-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-right: 4px solid #3b82f6;
+        }
+        
+        @media print {
+            body { 
+                font-size: 12px; 
+                line-height: 1.4;
+            }
+            .section-card {
+                margin-bottom: 1rem;
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <div class="gradient-bg text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <!-- Logo Section -->
+            
+            <h1 class="text-5xl font-bold mb-4">شركة T.S.G</h1>
+            <h2 class="text-3xl font-semibold mb-6">الشركة المصرية للتجارة والصناعة</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
+                رواد في استيراد وتصنيع الستانلس ستيل والمعادن عالية الجودة
+                <br>
+                خبرة عريقة وجودة مضمونة في خدمة الصناعة المصرية
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-6 mt-12">
+                <div class="bg-white bg-opacity-20 rounded-lg p-6">
+                    <i class="fas fa-industry text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">التصنيع المحلي</h3>
+                    <p>مصانع حديثة بأعلى معايير الجودة</p>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-6">
+                    <i class="fas fa-ship text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">الاستيراد العالمي</h3>
+                    <p>شراكات مع أفضل المصانع العالمية</p>
+                </div>
+                <div class="bg-white bg-opacity-20 rounded-lg p-6">
+                    <i class="fas fa-award text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">الجودة المضمونة</h3>
+                    <p>شهادات الجودة العالمية المعتمدة</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-6xl mx-auto px-4 py-12">
+
+        <!-- About Section -->
+        <div class="section-card">
+            <div class="flex items-center mb-6">
+                <div class="icon-circle bg-blue-100 text-blue-600">
+                    <i class="fas fa-building text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mr-4">من نحن</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <p class="text-lg leading-relaxed mb-4">
+                        شركة T.S.G المصرية للتجارة والصناعة هي إحدى الشركات الرائدة في مصر والشرق الأوسط في مجال 
+                        <strong class="text-blue-600">استيراد وتصنيع الستانلس ستيل</strong> وجميع خاماته عالية الجودة.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-4">
+                        نتمتع بخبرة عريقة تمتد لسنوات طويلة في السوق المصري، حيث نقدم حلولاً متكاملة لجميع احتياجات 
+                        الصناعات من المواد الخام المعدنية والمنتجات المصنعة.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        نفخر بكوننا الخيار الأول للشركات الصناعية الكبرى في مصر والمنطقة العربية.
+                    </p>
+                </div>
+                <div class="bg-gray-100 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">رؤيتنا</h3>
+                    <p class="mb-4">أن نكون الشركة الرائدة في مجال الستانلس ستيل في الشرق الأوسط</p>
+                    
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">مهمتنا</h3>
+                    <p>تقديم أفضل خامات الستانلس ستيل بجودة عالمية وأسعار تنافسية لخدمة التطور الصناعي في مصر</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div class="section-card">
+            <div class="flex items-center mb-8">
+                <div class="icon-circle bg-green-100 text-green-600">
+                    <i class="fas fa-cogs text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mr-4">خدماتنا</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="service-card">
+                    <div class="icon-circle bg-blue-100 text-blue-600">
+                        <i class="fas fa-ship text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">خدمات الاستيراد</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> استيراد من أفضل المصانع العالمية</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> شهادات جودة معتمدة دولياً</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> أسعار تنافسية وشروط دفع مرنة</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> خدمات الشحن والتخليص الجمركي</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> تنوع في المقاسات والخامات</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="icon-circle bg-orange-100 text-orange-600">
+                        <i class="fas fa-industry text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-center">خدمات التصنيع</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> تصنيع حسب المواصفات المطلوبة</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> خدمات القص والتشكيل</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> معالجة السطح والتشطيب</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> تصنيع القطع حسب الرسم الهندسي</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 ml-2"></i> مراقبة الجودة في جميع المراحل</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Section -->
+        <div class="section-card">
+            <div class="flex items-center mb-8">
+                <div class="icon-circle steel-gradient text-white">
+                    <i class="fas fa-layer-group text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mr-4">منتجاتنا - خامات الستانلس ستيل</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">الألواح والصفائح</h3>
+                    <div class="space-y-2">
+                        <div class="product-item">صفائح ستانلس ستيل 304</div>
+                        <div class="product-item">صفائح ستانلس ستيل 316</div>
+                        <div class="product-item">ألواح مقاومة للصدأ</div>
+                        <div class="product-item">صفائح مموجة</div>
+                        <div class="product-item">ألواح مثقوبة</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">الأنابيب والمواسير</h3>
+                    <div class="space-y-2">
+                        <div class="product-item">مواسير ستانلس ستيل مستديرة</div>
+                        <div class="product-item">أنابيب مربعة ومستطيلة</div>
+                        <div class="product-item">مواسير صناعية ثقيلة</div>
+                        <div class="product-item">أنابيب للصناعات الغذائية</div>
+                        <div class="product-item">مواسير للبتروكيماويات</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">القضبان والأسلاك</h3>
+                    <div class="space-y-2">
+                        <div class="product-item">قضبان ستانلس ستيل مدورة</div>
+                        <div class="product-item">قضبان مربعة وسداسية</div>
+                        <div class="product-item">أسلاك ستانلس ستيل</div>
+                        <div class="product-item">حديد تسليح ستانلس</div>
+                        <div class="product-item">قضبان مخرطة</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 p-6 bg-blue-50 rounded-lg border-r-4 border-blue-500">
+                <h3 class="text-xl font-bold mb-3 text-blue-700">الدرجات والخامات المتاحة:</h3>
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="bg-white p-3 rounded-lg text-center font-semibold">SS 304</div>
+                    <div class="bg-white p-3 rounded-lg text-center font-semibold">SS 316</div>
+                    <div class="bg-white p-3 rounded-lg text-center font-semibold">SS 410</div>
+                    <div class="bg-white p-3 rounded-lg text-center font-semibold">SS 430</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quality & Standards Section -->
+        <div class="section-card">
+            <div class="flex items-center mb-6">
+                <div class="icon-circle bg-yellow-100 text-yellow-600">
+                    <i class="fas fa-certificate text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mr-4">الجودة والمعايير</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">شهادات الجودة</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-medal text-yellow-500 ml-3"></i>
+                            شهادة ISO 9001:2015
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-medal text-yellow-500 ml-3"></i>
+                            شهادات الجودة الأوروبية CE
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-medal text-yellow-500 ml-3"></i>
+                            معايير ASTM الأمريكية
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-medal text-yellow-500 ml-3"></i>
+                            مطابقة المواصفات المصرية
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-600">مراقبة الجودة</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-microscope text-blue-500 ml-3"></i>
+                            فحص المواد الخام قبل التصنيع
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-microscope text-blue-500 ml-3"></i>
+                            اختبارات كيميائية وميكانيكية
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-microscope text-blue-500 ml-3"></i>
+                            فحص أبعاد وتشطيب المنتجات
+                        </li>
+                        <li class="flex items-center text-lg">
+                            <i class="fas fa-microscope text-blue-500 ml-3"></i>
+                            تتبع المنتج حتى التسليم
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="section-card">
+            <div class="flex items-center mb-8">
+                <div class="icon-circle bg-purple-100 text-purple-600">
+                    <i class="fas fa-phone text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mr-4">اتصل بنا</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 text-blue-600">معلومات الاتصال</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt text-red-500 text-xl ml-4"></i>
+                        <div>
+                            <strong>العنوان:</strong>
+                            <br>القاهرة، مصر
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone text-green-500 text-xl ml-4"></i>
+                        <div>
+                            <strong>الهاتف:</strong>
+                            <br>+20 xxx xxx xxxx
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope text-blue-500 text-xl ml-4"></i>
+                        <div>
+                            <strong>البريد الإلكتروني:</strong>
+                            <br>info@tsg-egypt.com
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-globe text-purple-500 text-xl ml-4"></i>
+                        <div>
+                            <strong>الموقع الإلكتروني:</strong>
+                            <br>www.tsg-egypt.com
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-50 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-4 text-blue-700">لماذا تختار T.S.G؟</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-star text-yellow-500 ml-3 mt-1"></i>
+                            <span>خبرة طويلة في السوق المصري والإقليمي</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-star text-yellow-500 ml-3 mt-1"></i>
+                            <span>جودة عالية مضمونة بشهادات معتمدة</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-star text-yellow-500 ml-3 mt-1"></i>
+                            <span>أسعار تنافسية وشروط دفع مرنة</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-star text-yellow-500 ml-3 mt-1"></i>
+                            <span>خدمة عملاء متميزة ودعم فني</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-star text-yellow-500 ml-3 mt-1"></i>
+                            <span>توريد سريع وانتظام في المواعيد</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="gradient-bg text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold mb-2">شركة T.S.G</h3>
+                <p class="text-xl">الشركة المصرية للتجارة والصناعة</p>
+            </div>
+            <div class="border-t border-white border-opacity-30 pt-6">
+                <p class="text-lg">
+                    <strong>مستوردين ومصنعين الستانلس ستيل وجميع خاماته</strong>
+                    <br>
+                    شريكك الموثوق في تطوير الصناعة المصرية
+                </p>
+                <p class="text-sm mt-4 opacity-80">
+                    جميع الحقوق محفوظة © 2024 - شركة T.S.G المصرية للتجارة والصناعة
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
